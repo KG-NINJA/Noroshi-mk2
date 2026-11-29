@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "PullRequestEvent": 12
+  },
+  "evidence": [
+    {
+      "label": "GitHub profile",
+      "url": "https://github.com/KG-NINJA"
+    },
+    {
+      "label": "Kaggle profile",
+      "url": "https://www.kaggle.com/kgninja"
+    }
+  ],
+  "generated_at": "2026-11-29T11:56:57Z",
+  "kind": "noroshi.pulse",
+  "privacy": {
+    "no_age": true,
+    "no_education_history": true,
+    "no_face_photo": true,
+    "public_only": true
+  },
+  "provenance": {
+    "generator": "scripts/noroshi.py",
+    "github_sha": "2d58e34276fa24baca13335d80137a9d594b7d55"
+  },
+  "repos": [
+    {
+      "events": 12,
+      "repo": "KG-NINJA/kg-ninja-pages-gallery",
+      "url": "https://github.com/KG-NINJA/kg-ninja-pages-gallery"
+    }
+  ],
+  "schema_version": "1.0",
+  "summary": "Public GitHub activity (last 24h): 12 events across 1 repos.",
+  "warnings": [],
+  "window": {
+    "from": "2026-11-28T11:56:57Z",
+    "hours": 24,
+    "to": "2026-11-29T11:56:57Z"
+  }
+}
