@@ -1,18 +1,17 @@
-# NOROSHI — 2026-12-03
+# NOROSHI — 2026-12-04
 
-Public GitHub activity (last 24h): 20 events across 5 repos.
+Public GitHub activity (last 24h): 8 events across 4 repos.
 
-Window: 2026-12-02T02:17:34Z → 2026-12-03T02:17:34Z
+Window: 2026-12-03T04:17:26Z → 2026-12-04T04:17:26Z
 
 ## Evidence
 - https://github.com/KG-NINJA
 - https://www.kaggle.com/kgninja
 
 ## Top repos (by public activity)
-- KG-NINJA/openai-to-z-fuwa (5)
-- KG-NINJA/openai-to-z-gpt6.2 (5)
-- KG-NINJA/ForceField-WiFi-Lab (4)
-- KG-NINJA/MusicSmooth-0.1 (4)
-- KG-NINJA/MusicSmooth (2)
+- KG-NINJA/HyperXosist-Agent (2)
+- KG-NINJA/kokacuPoly (2)
+- KG-NINJA/KOMESAITO (2)
+- KG-NINJA/SiranKeed2 (2)
 
 Privacy-by-design: no face photo, age, or education history is published.

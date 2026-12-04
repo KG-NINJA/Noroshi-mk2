@@ -1,8 +1,6 @@
 {
   "counts": {
-    "CreateEvent": 1,
-    "PullRequestEvent": 14,
-    "PushEvent": 5
+    "PullRequestEvent": 8
   },
   "evidence": [
     {
@@ -14,7 +12,7 @@
       "url": "https://www.kaggle.com/kgninja"
     }
   ],
-  "generated_at": "2026-12-03T02:17:34Z",
+  "generated_at": "2026-12-04T04:17:26Z",
   "kind": "noroshi.pulse",
   "privacy": {
     "no_age": true,
@@ -24,41 +22,36 @@
   },
   "provenance": {
     "generator": "scripts/noroshi.py",
-    "github_sha": "3186946ffadfc08f75ff29dea12cbfa84161079f"
+    "github_sha": "3d58ff6ecd81e4773f3e51e91a7c787bd9678ffa"
   },
   "repos": [
     {
-      "events": 5,
-      "repo": "KG-NINJA/openai-to-z-fuwa",
-      "url": "https://github.com/KG-NINJA/openai-to-z-fuwa"
-    },
-    {
-      "events": 5,
-      "repo": "KG-NINJA/openai-to-z-gpt6.2",
-      "url": "https://github.com/KG-NINJA/openai-to-z-gpt6.2"
-    },
-    {
-      "events": 4,
-      "repo": "KG-NINJA/ForceField-WiFi-Lab",
-      "url": "https://github.com/KG-NINJA/ForceField-WiFi-Lab"
-    },
-    {
-      "events": 4,
-      "repo": "KG-NINJA/MusicSmooth-0.1",
-      "url": "https://github.com/KG-NINJA/MusicSmooth-0.1"
+      "events": 2,
+      "repo": "KG-NINJA/HyperXosist-Agent",
+      "url": "https://github.com/KG-NINJA/HyperXosist-Agent"
     },
     {
       "events": 2,
-      "repo": "KG-NINJA/MusicSmooth",
-      "url": "https://github.com/KG-NINJA/MusicSmooth"
+      "repo": "KG-NINJA/kokacuPoly",
+      "url": "https://github.com/KG-NINJA/kokacuPoly"
+    },
+    {
+      "events": 2,
+      "repo": "KG-NINJA/KOMESAITO",
+      "url": "https://github.com/KG-NINJA/KOMESAITO"
+    },
+    {
+      "events": 2,
+      "repo": "KG-NINJA/SiranKeed2",
+      "url": "https://github.com/KG-NINJA/SiranKeed2"
     }
   ],
   "schema_version": "1.0",
-  "summary": "Public GitHub activity (last 24h): 20 events across 5 repos.",
+  "summary": "Public GitHub activity (last 24h): 8 events across 4 repos.",
   "warnings": [],
   "window": {
-    "from": "2026-12-02T02:17:34Z",
+    "from": "2026-12-03T04:17:26Z",
     "hours": 24,
-    "to": "2026-12-03T02:17:34Z"
+    "to": "2026-12-04T04:17:26Z"
   }
 }
