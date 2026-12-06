@@ -4,6 +4,13 @@
   "home_page_url": "https://KG-NINJA.github.io/Noroshi-mk2/",
   "items": [
     {
+      "content_text": "No qualifying public GitHub activity in the last 24h. Pulse kept alive.",
+      "date_published": "2026-12-06T11:55:17Z",
+      "id": "noroshi-2026-12-06",
+      "title": "NOROSHI pulse — 2026-12-06",
+      "url": "https://KG-NINJA.github.io/Noroshi-mk2/noroshi/daily/2026-12-06.md"
+    },
+    {
       "content_text": "Public GitHub activity (last 24h): 2 events across 1 repos.",
       "date_published": "2026-12-05T11:58:07Z",
       "id": "noroshi-2026-12-05",
@@ -205,13 +212,6 @@
       "id": "noroshi-2026-11-06",
       "title": "NOROSHI pulse — 2026-11-06",
       "url": "https://KG-NINJA.github.io/Noroshi-mk2/noroshi/daily/2026-11-06.md"
-    },
-    {
-      "content_text": "Public GitHub activity (last 24h): 2 events across 1 repos.",
-      "date_published": "2026-11-05T10:56:44Z",
-      "id": "noroshi-2026-11-05",
-      "title": "NOROSHI pulse — 2026-11-05",
-      "url": "https://KG-NINJA.github.io/Noroshi-mk2/noroshi/daily/2026-11-05.md"
     }
   ],
   "title": "KGNINJA — NOROSHI",

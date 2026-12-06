@@ -1,14 +1,13 @@
-# NOROSHI — 2026-12-05
+# NOROSHI — 2026-12-06
 
-Public GitHub activity (last 24h): 2 events across 1 repos.
+No qualifying public GitHub activity in the last 24h. Pulse kept alive.
 
-Window: 2026-12-04T11:58:07Z → 2026-12-05T11:58:07Z
+Window: 2026-12-05T11:55:17Z → 2026-12-06T11:55:17Z
 
 ## Evidence
 - https://github.com/KG-NINJA
 - https://www.kaggle.com/kgninja
 
 ## Top repos (by public activity)
-- KG-NINJA/StarDogs (2)
 
 Privacy-by-design: no face photo, age, or education history is published.
