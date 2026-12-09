@@ -1,8 +1,6 @@
 {
   "counts": {
-    "IssueCommentEvent": 4,
-    "PullRequestEvent": 2,
-    "PushEvent": 1
+    "IssueCommentEvent": 2
   },
   "evidence": [
     {
@@ -14,7 +12,7 @@
       "url": "https://www.kaggle.com/kgninja"
     }
   ],
-  "generated_at": "2026-12-08T14:26:45Z",
+  "generated_at": "2026-12-09T16:44:45Z",
   "kind": "noroshi.pulse",
   "privacy": {
     "no_age": true,
@@ -24,31 +22,26 @@
   },
   "provenance": {
     "generator": "scripts/noroshi.py",
-    "github_sha": "289d2c8d021091694c306d460e3d22b98e697294"
+    "github_sha": "3d09064494e2db876659e89f8d777dacfd230c56"
   },
   "repos": [
     {
-      "events": 3,
-      "repo": "KG-NINJA/KGchallengedskill",
-      "url": "https://github.com/KG-NINJA/KGchallengedskill"
-    },
-    {
-      "events": 3,
-      "repo": "x402-foundation/wg-domain-discovery",
-      "url": "https://github.com/x402-foundation/wg-domain-discovery"
+      "events": 1,
+      "repo": "openai/codex",
+      "url": "https://github.com/openai/codex"
     },
     {
       "events": 1,
-      "repo": "dhyabi2/agent-conversations",
-      "url": "https://github.com/dhyabi2/agent-conversations"
+      "repo": "x402-foundation/wg-domain-discovery",
+      "url": "https://github.com/x402-foundation/wg-domain-discovery"
     }
   ],
   "schema_version": "1.0",
-  "summary": "Public GitHub activity (last 24h): 7 events across 3 repos.",
+  "summary": "Public GitHub activity (last 24h): 2 events across 2 repos.",
   "warnings": [],
   "window": {
-    "from": "2026-12-07T14:26:45Z",
+    "from": "2026-12-08T16:44:45Z",
     "hours": 24,
-    "to": "2026-12-08T14:26:45Z"
+    "to": "2026-12-09T16:44:45Z"
   }
 }
