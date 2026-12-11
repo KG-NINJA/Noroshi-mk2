@@ -1,7 +1,5 @@
 {
-  "counts": {
-    "IssueCommentEvent": 1
-  },
+  "counts": {},
   "evidence": [
     {
       "label": "GitHub profile",
@@ -12,7 +10,7 @@
       "url": "https://www.kaggle.com/kgninja"
     }
   ],
-  "generated_at": "2026-12-10T18:11:46Z",
+  "generated_at": "2026-12-11T19:34:48Z",
   "kind": "noroshi.pulse",
   "privacy": {
     "no_age": true,
@@ -22,21 +20,15 @@
   },
   "provenance": {
     "generator": "scripts/noroshi.py",
-    "github_sha": "73785dd313914f117fcdbf46040af1c1c8bcdeab"
+    "github_sha": "9c25a5f0a05f7c0423128dc27ab440f2a722b2a5"
   },
-  "repos": [
-    {
-      "events": 1,
-      "repo": "x402-foundation/wg-domain-discovery",
-      "url": "https://github.com/x402-foundation/wg-domain-discovery"
-    }
-  ],
+  "repos": [],
   "schema_version": "1.0",
-  "summary": "Public GitHub activity (last 24h): 1 events across 1 repos.",
+  "summary": "No qualifying public GitHub activity in the last 24h. Pulse kept alive.",
   "warnings": [],
   "window": {
-    "from": "2026-12-09T18:11:46Z",
+    "from": "2026-12-10T19:34:48Z",
     "hours": 24,
-    "to": "2026-12-10T18:11:46Z"
+    "to": "2026-12-11T19:34:48Z"
   }
 }
