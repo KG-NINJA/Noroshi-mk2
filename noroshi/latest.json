@@ -1,5 +1,8 @@
 {
-  "counts": {},
+  "counts": {
+    "PullRequestEvent": 2,
+    "PushEvent": 1
+  },
   "evidence": [
     {
       "label": "GitHub profile",
@@ -10,7 +13,7 @@
       "url": "https://www.kaggle.com/kgninja"
     }
   ],
-  "generated_at": "2026-12-13T17:44:16Z",
+  "generated_at": "2026-12-14T19:16:40Z",
   "kind": "noroshi.pulse",
   "privacy": {
     "no_age": true,
@@ -20,15 +23,26 @@
   },
   "provenance": {
     "generator": "scripts/noroshi.py",
-    "github_sha": "4d41d193eaf168d00e728d014f325ffbbbdad71d"
+    "github_sha": "42e9d86f846de4dc33017faa9b9c620f4fd14b9d"
   },
-  "repos": [],
+  "repos": [
+    {
+      "events": 2,
+      "repo": "KG-NINJA/RealtimeEdgeCam",
+      "url": "https://github.com/KG-NINJA/RealtimeEdgeCam"
+    },
+    {
+      "events": 1,
+      "repo": "KG-NINJA/dotchatpy",
+      "url": "https://github.com/KG-NINJA/dotchatpy"
+    }
+  ],
   "schema_version": "1.0",
-  "summary": "No qualifying public GitHub activity in the last 24h. Pulse kept alive.",
+  "summary": "Public GitHub activity (last 24h): 3 events across 2 repos.",
   "warnings": [],
   "window": {
-    "from": "2026-12-12T17:44:16Z",
+    "from": "2026-12-13T19:16:40Z",
     "hours": 24,
-    "to": "2026-12-13T17:44:16Z"
+    "to": "2026-12-14T19:16:40Z"
   }
 }
