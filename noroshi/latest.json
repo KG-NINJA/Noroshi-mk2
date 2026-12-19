@@ -1,6 +1,6 @@
 {
   "counts": {
-    "PullRequestEvent": 6
+    "PullRequestEvent": 2
   },
   "evidence": [
     {
@@ -12,7 +12,7 @@
       "url": "https://www.kaggle.com/kgninja"
     }
   ],
-  "generated_at": "2026-12-18T09:37:02Z",
+  "generated_at": "2026-12-19T09:13:38Z",
   "kind": "noroshi.pulse",
   "privacy": {
     "no_age": true,
@@ -22,21 +22,21 @@
   },
   "provenance": {
     "generator": "scripts/noroshi.py",
-    "github_sha": "93488688f50344db03a9191c10a52e8464a30ff4"
+    "github_sha": "0113c07715b541210eeec3cf6e05e6258bb46863"
   },
   "repos": [
     {
-      "events": 6,
+      "events": 2,
       "repo": "KG-NINJA/idea2hardware",
       "url": "https://github.com/KG-NINJA/idea2hardware"
     }
   ],
   "schema_version": "1.0",
-  "summary": "Public GitHub activity (last 24h): 6 events across 1 repos.",
+  "summary": "Public GitHub activity (last 24h): 2 events across 1 repos.",
   "warnings": [],
   "window": {
-    "from": "2026-12-17T09:37:02Z",
+    "from": "2026-12-18T09:13:38Z",
     "hours": 24,
-    "to": "2026-12-18T09:37:02Z"
+    "to": "2026-12-19T09:13:38Z"
   }
 }
