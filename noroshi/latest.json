@@ -1,6 +1,7 @@
 {
   "counts": {
-    "PullRequestEvent": 2
+    "IssueCommentEvent": 1,
+    "PullRequestEvent": 6
   },
   "evidence": [
     {
@@ -12,7 +13,7 @@
       "url": "https://www.kaggle.com/kgninja"
     }
   ],
-  "generated_at": "2026-12-19T09:13:38Z",
+  "generated_at": "2026-12-20T09:23:31Z",
   "kind": "noroshi.pulse",
   "privacy": {
     "no_age": true,
@@ -22,21 +23,26 @@
   },
   "provenance": {
     "generator": "scripts/noroshi.py",
-    "github_sha": "0113c07715b541210eeec3cf6e05e6258bb46863"
+    "github_sha": "a2743c14d60699484f2f125d4c4e610922b3eda6"
   },
   "repos": [
     {
-      "events": 2,
+      "events": 6,
       "repo": "KG-NINJA/idea2hardware",
       "url": "https://github.com/KG-NINJA/idea2hardware"
+    },
+    {
+      "events": 1,
+      "repo": "x402-foundation/wg-domain-discovery",
+      "url": "https://github.com/x402-foundation/wg-domain-discovery"
     }
   ],
   "schema_version": "1.0",
-  "summary": "Public GitHub activity (last 24h): 2 events across 1 repos.",
+  "summary": "Public GitHub activity (last 24h): 7 events across 2 repos.",
   "warnings": [],
   "window": {
-    "from": "2026-12-18T09:13:38Z",
+    "from": "2026-12-19T09:23:31Z",
     "hours": 24,
-    "to": "2026-12-19T09:13:38Z"
+    "to": "2026-12-20T09:23:31Z"
   }
 }
