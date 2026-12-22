@@ -1,7 +1,5 @@
 {
-  "counts": {
-    "PullRequestEvent": 3
-  },
+  "counts": {},
   "evidence": [
     {
       "label": "GitHub profile",
@@ -12,7 +10,7 @@
       "url": "https://www.kaggle.com/kgninja"
     }
   ],
-  "generated_at": "2026-12-21T10:35:36Z",
+  "generated_at": "2026-12-22T10:14:42Z",
   "kind": "noroshi.pulse",
   "privacy": {
     "no_age": true,
@@ -22,26 +20,15 @@
   },
   "provenance": {
     "generator": "scripts/noroshi.py",
-    "github_sha": "068ae5fe6ad4dd74c3352115eb06c53a6046d170"
+    "github_sha": "03c29d281c14704730bd991e3048d21f5d873b03"
   },
-  "repos": [
-    {
-      "events": 2,
-      "repo": "KG-NINJA/HyperXosist-Agent",
-      "url": "https://github.com/KG-NINJA/HyperXosist-Agent"
-    },
-    {
-      "events": 1,
-      "repo": "KG-NINJA/idea2hardware",
-      "url": "https://github.com/KG-NINJA/idea2hardware"
-    }
-  ],
+  "repos": [],
   "schema_version": "1.0",
-  "summary": "Public GitHub activity (last 24h): 3 events across 2 repos.",
+  "summary": "No qualifying public GitHub activity in the last 24h. Pulse kept alive.",
   "warnings": [],
   "window": {
-    "from": "2026-12-20T10:35:36Z",
+    "from": "2026-12-21T10:14:42Z",
     "hours": 24,
-    "to": "2026-12-21T10:35:36Z"
+    "to": "2026-12-22T10:14:42Z"
   }
 }
