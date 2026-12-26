@@ -1,8 +1,8 @@
-# NOROSHI — 2026-12-25
+# NOROSHI — 2026-12-26
 
 No qualifying public GitHub activity in the last 24h. Pulse kept alive.
 
-Window: 2026-12-24T10:34:10Z → 2026-12-25T10:34:10Z
+Window: 2026-12-25T09:59:53Z → 2026-12-26T09:59:53Z
 
 ## Evidence
 - https://github.com/KG-NINJA
