@@ -1,5 +1,8 @@
 {
-  "counts": {},
+  "counts": {
+    "PullRequestEvent": 6,
+    "PushEvent": 1
+  },
   "evidence": [
     {
       "label": "GitHub profile",
@@ -10,7 +13,7 @@
       "url": "https://www.kaggle.com/kgninja"
     }
   ],
-  "generated_at": "2026-12-26T09:59:53Z",
+  "generated_at": "2026-12-27T10:17:19Z",
   "kind": "noroshi.pulse",
   "privacy": {
     "no_age": true,
@@ -20,15 +23,31 @@
   },
   "provenance": {
     "generator": "scripts/noroshi.py",
-    "github_sha": "0f9c129a55864409883c09f857218c8b7975a8c6"
+    "github_sha": "c7775da6f6343bce992660c5eabd842c0bf475b7"
   },
-  "repos": [],
+  "repos": [
+    {
+      "events": 3,
+      "repo": "KG-NINJA/seiun",
+      "url": "https://github.com/KG-NINJA/seiun"
+    },
+    {
+      "events": 2,
+      "repo": "KG-NINJA/openai-to-z-writeup-generator",
+      "url": "https://github.com/KG-NINJA/openai-to-z-writeup-generator"
+    },
+    {
+      "events": 2,
+      "repo": "KG-NINJA/ZeroZenZero",
+      "url": "https://github.com/KG-NINJA/ZeroZenZero"
+    }
+  ],
   "schema_version": "1.0",
-  "summary": "No qualifying public GitHub activity in the last 24h. Pulse kept alive.",
+  "summary": "Public GitHub activity (last 24h): 7 events across 3 repos.",
   "warnings": [],
   "window": {
-    "from": "2026-12-25T09:59:53Z",
+    "from": "2026-12-26T10:17:19Z",
     "hours": 24,
-    "to": "2026-12-26T09:59:53Z"
+    "to": "2026-12-27T10:17:19Z"
   }
 }
